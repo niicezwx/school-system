@@ -1,4 +1,4 @@
-package randomCode.school.domain;
+package randomCode.school.src.domain;
 
 public class Person {
     private String name;

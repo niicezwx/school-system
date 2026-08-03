@@ -1,8 +1,8 @@
-package randomCode.school.test;
+package randomCode.school.src.app;
 
-import randomCode.school.domain.Student;
+import randomCode.school.src.domain.Student;
 
-public class SchoolClass {
+public class SchoolManager {
     public static void main(String[] args) {
         Student[] students = {
                 new Student("Lucas Almeida", 17, 'M', "3rd Year A", new int[]{21, 22, 23, 24}),
